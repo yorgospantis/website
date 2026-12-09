@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Yorgos Pantis</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Yorgos Pantis — site under construction. Reach out by email or LinkedIn.">
+    <meta name="robots" content="noindex">
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+        }
+
+        body {
+            font-family: 'Poppins', Arial, sans-serif;
+            background: radial-gradient(1200px 600px at 50% -10%, #12233f 0%, #0a0a0a 60%, #000 100%);
+            color: #f5f7fa;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            min-height: 100%;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 560px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            padding: 48px 40px;
+            text-align: center;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(0, 123, 255, 0.15);
+            color: #7db8ff;
+            border: 1px solid rgba(0, 123, 255, 0.35);
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 5px 14px;
+            border-radius: 999px;
+            margin-bottom: 26px;
+        }
+
+        .pill .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #ffb020;
+            box-shadow: 0 0 0 0 rgba(255, 176, 32, 0.6);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(255, 176, 32, 0.5); }
+            70% { box-shadow: 0 0 0 8px rgba(255, 176, 32, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(255, 176, 32, 0); }
+        }
+
+        h1 {
+            font-size: 1.9rem;
+            font-weight: 700;
+            margin: 0 0 10px;
+            letter-spacing: -0.01em;
+        }
+
+        .subtitle {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: #cdd5e0;
+            margin: 0 0 18px;
+        }
+
+        p {
+            color: #9aa5b4;
+            line-height: 1.6;
+            margin: 0 auto 30px;
+            max-width: 420px;
+        }
+
+        .links {
+            display: flex;
+            gap: 14px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 13px 24px;
+            border-radius: 12px;
+            font-size: 1rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .btn i {
+            font-size: 1.25rem;
+            line-height: 1;
+        }
+
+        .btn-email {
+            background: #007bff;
+            color: #fff;
+            box-shadow: 0 8px 20px rgba(0, 123, 255, 0.35);
+        }
+
+        .btn-email:hover {
+            background: #0056b3;
+            transform: translateY(-2px);
+        }
+
+        .btn-linkedin {
+            background: #0a66c2;
+            color: #fff;
+            box-shadow: 0 8px 20px rgba(10, 102, 194, 0.35);
+        }
+
+        .btn-linkedin:hover {
+            background: #084e95;
+            transform: translateY(-2px);
+        }
+
+        .footer {
+            margin-top: 34px;
+            font-size: 0.82rem;
+            color: #6b7280;
+        }
+
+        @media (max-width: 480px) {
+            .card {
+                padding: 38px 24px;
+            }
+
+            h1 {
+                font-size: 1.55rem;
+            }
+
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="card">
+        <span class="pill"><span class="dot"></span>Under Construction</span>
+        <h1>Yorgos Pantis</h1>
+        <p class="subtitle">We'll be back soon.</p>
+        <p>This site is currently being updated. In the meantime, feel free to reach out to Yorgos
+            by email or connect on LinkedIn.</p>
+        <div class="links">
+            <a class="btn btn-email" href="mailto:pantisyorgos@gmail.com">
+                <i class="fas fa-envelope"></i> Email
+            </a>
+            <a class="btn btn-linkedin" href="https://www.linkedin.com/in/yorgospantis" target="_blank"
+                rel="noopener noreferrer">
+                <i class="fab fa-linkedin-in"></i> LinkedIn
+            </a>
+        </div>
+        <div class="footer">© 2026 Yorgos Pantis</div>
+    </main>
+</body>
+
+</html>
